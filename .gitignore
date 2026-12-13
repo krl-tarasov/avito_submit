@@ -1,0 +1,13 @@
+# данные не кладём в git: 730 МБ train + 220 МБ test
+data/*.csv
+data/*.csv.gz
+data/features/*.parquet
+data/submission*.csv
+
+# служебное
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+data/compressed/
